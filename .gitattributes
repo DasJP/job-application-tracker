@@ -1,0 +1,3 @@
+# Store text with Linux line endings. Scripts written on Windows would
+# otherwise fail on the Linux machines that run the pipeline and the server.
+* text=auto eol=lf

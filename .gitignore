@@ -1,0 +1,21 @@
+# Dependencies and build output (recreated by npm)
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Secrets: real values never go into Git. Only the example file does.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Database backups and exported data
+backups/
+*.dump
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
